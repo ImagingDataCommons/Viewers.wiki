@@ -1,4 +1,5 @@
-# Deploy Process (WIP)
+<sub>Reference: https://github.com/OHIF/Viewers/issues/1924</sub>
+
 ## Steps
 1. Make changes in OHIF/Viewers
 1. Bring changes to IDC fork sandbox branch
